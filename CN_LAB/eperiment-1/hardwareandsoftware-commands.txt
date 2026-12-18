@@ -1,0 +1,171 @@
+
+C:\Users\PRASHANTHI>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::7659:5e6c:8ec7:fb93%30
+   IPv4 Address. . . . . . . . . . . : 172.31.208.1
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::a558:8c39:67b4:31ff%18
+   IPv4 Address. . . . . . . . . . . : 172.19.31.56
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Default Gateway . . . . . . . . . : 172.19.0.1
+
+C:\Users\PRASHANTHI>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-KNG8IHSQ
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-37-AD-06
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::7659:5e6c:8ec7:fb93%30(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.31.208.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 503321949
+   DHCPv6 Client DUID. . . . . . . . : 00-01-01-00-31-99-CB-D2-F8-3D-C6-73-6C-7A
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #2
+   Physical Address. . . . . . . . . : FA-3D-C6-73-6C-7A
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #3
+   Physical Address. . . . . . . . . : FE-3D-C6-73-6C-7A
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+   Physical Address. . . . . . . . . : F8-3D-C6-73-6C-7A
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::a558:8c39:67b4:31ff%18(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.19.31.56(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Lease Obtained. . . . . . . . . . : 18 December 2026 09:38:42
+   Lease Expires . . . . . . . . . . : 18 December 2026 11:57:24
+   Default Gateway . . . . . . . . . : 172.19.0.1
+   DHCP Server . . . . . . . . . . . : 172.19.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 217595334
+   DHCPv6 Client DUID. . . . . . . . : 00-01-01-00-31-99-CB-D2-F8-3D-C6-73-6C-7A
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\PRASHANTHI>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\PRASHANTHI>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\PRASHANTHI>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=449ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=239ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=737ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=1497ms TTL=116
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 239ms, Maximum = 1497ms, Average = 730ms
+
+C:\Users\PRASHANTHI>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1017::65
+          2404:6800:4000:1017::8b
+          2404:6800:4000:1017::64
+          2404:6800:4000:1017::8a
+          192.178.193.139
+          192.178.193.113
+          192.178.193.138
+          192.178.193.101
+          192.178.193.102
+          192.178.193.100
+
+
+C:\Users\PRASHANTHI>tracert google.com
+
+Tracing route to google.com [192.178.193.102]
+over a maximum of 30 hops:
+
+  1     7 ms    12 ms     *     172.19.0.1
+  2   196 ms    32 ms    20 ms  static-14-192-0-209.pol.net.in [14.192.0.209]
+  3     *        *        *     Request timed out.
+  4     *        *        *     Request timed out.
+  5     *        *        *     Request timed out.
+  6     *        *        *     Request timed out.
+  7     *        *        *     Request timed out.
+  8  3928 ms     *       92 ms  192.178.69.242
+  9    63 ms  2942 ms  1144 ms  ly-in-f102.1e100.net [192.178.193.102]
+
+Trace complete.
+
+C:\Users\PRASHANTHI>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+F8-3D-C6-73-6C-7A   \Device\Tcpip_{F2F85E0D-734E-4F50-B851-C06BE0076A29}
